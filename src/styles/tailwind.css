@@ -1,9 +1,48 @@
-@import 'tailwindcss';
+@import "tailwindcss";
 
 @plugin '@tailwindcss/typography';
 @plugin '@tailwindcss/forms';
 @import "tailwindcss-animated";
 @import "tailwindcss-intersect";
+
+@plugin "daisyui" {
+  themes: synthwave;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: false;
+  prefersdark: false;
+  color-scheme: "light";
+  --color-base-100: #f3f3f3;
+  --color-base-200: #e8e8e8;
+  --color-base-300: #0d0d0d;
+  --color-base-content: #0d0d0d;
+  --color-primary: #fe5900;
+  --color-primary-content: oklch(28% 0.066 53.813);
+  --color-secondary: #0c76fe;
+  --color-secondary-content: oklch(30% 0.056 229.695);
+  --color-accent: #feb0d7;
+  --color-accent-content: oklch(29% 0.149 302.717);
+  --color-neutral: #f9b429;
+  --color-neutral-content: oklch(98% 0.001 106.423);
+  --color-info: #87986c;
+  --color-info-content: oklch(30% 0.056 229.695);
+  --color-success: #adc4fa;
+  --color-success-content: oklch(26% 0.065 152.934);
+  --color-warning: #b16845;
+  --color-warning-content: oklch(26% 0.079 36.259);
+  --color-error: #e82424;
+  --color-error-content: oklch(25% 0.092 26.042);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.5rem;
+  --radius-box: 0.5rem;
+  --size-selector: 0.28125rem;
+  --size-field: 0.3125rem;
+  --border: 2px;
+  --depth: 0;
+  --noise: 0;
+}
 
 @theme {
   /* Her tilføjes theme variable // tokens */
@@ -19,9 +58,7 @@
   }
 }
 
-@layer components{
-
+@layer components {
 }
-@layer utilities{
-  
+@layer utilities {
 }
